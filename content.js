@@ -67,6 +67,36 @@ const CONTENT = {
       code: "https://github.com/Ananya-class/Lung-cancer-Prediction", live: "",
       demo: "lung", colors: ["#fff0f2", "#a81c45"] }
   ],
+  designs: [
+    {
+      title: "Office Life Doodle Sheet",
+      tool: "Adobe Express / Illustration",
+      tag: "Editorial & Stickers",
+      src: "image1.jpg",
+      alt: "Warm peach doodle sheet showing office expressions, ideas, gifts, and celebrations"
+    },
+    {
+      title: "HOT DEALS Sale Collage",
+      tool: "Adobe Express",
+      tag: "Campaign & Fashion",
+      src: "image2.jpg",
+      alt: "Fashion sale poster collage with red badge, editorial portraits, and dress sketches"
+    },
+    {
+      title: "WINE Editorial Graphic",
+      tool: "Adobe Express",
+      tag: "Typography & Poster",
+      src: "image3.jpeg",
+      alt: "Monochrome poster combining serif WINE typography, wine glass, and high heels"
+    },
+    {
+      title: "Polaroid & Doodle Scrapbook",
+      tool: "Adobe Express",
+      tag: "Social Collage",
+      src: "image4.jpeg",
+      alt: "Soft blue scrapbook collage with tilted Polaroid frames and hand-drawn hearts and birds"
+    }
+  ],
 
   experience: [
     { when: "2026 to now", role: "Community Growth Intern", org: "Student Tribe",
