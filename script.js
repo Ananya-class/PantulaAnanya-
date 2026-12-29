@@ -54,3 +54,39 @@ addEventListener("pointermove", e => {
   const d = Math.hypot(dx, dy) || 1, reach = Math.min(3.5, d / 30);
   pupils.setAttribute("transform", `translate(${dx / d * reach} ${dy / d * reach})`);
 });
+const designGrid = document.getElementById("design-gallery");
+const lightbox = document.getElementById("design-lightbox");
+const lightboxImg = document.getElementById("design-lightbox-img");
+const lightboxCaption = document.getElementById("design-lightbox-caption");
+
+if (designGrid && Array.isArray(CONTENT.designs)) {
+  designGrid.innerHTML = CONTENT.designs
+    .map(
+      (item, i) => `
+        <article class="design-card" data-index="${i}">
+          <img src="${item.src}" alt="${item.alt}" loading="lazy">
+          <div class="design-meta">
+            <strong>${item.title}</strong>
+            <span>${item.tag} · ${item.tool}</span>
+          </div>
+        </article>
+      `
+    )
+    .join("");
+
+  designGrid.addEventListener("click", (e) => {
+    const card = e.target.closest(".design-card");
+    if (!card) return;
+    const item = CONTENT.designs[Number(card.dataset.index)];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt;
+    lightboxCaption.textContent = `${item.title} — ${item.tool}`;
+    lightbox.hidden = false;
+  });
+}
+
+lightbox?.addEventListener("click", (e) => {
+  if (e.target === lightbox || e.target.classList.contains("design-close")) {
+    lightbox.hidden = true;
+  }
+});
