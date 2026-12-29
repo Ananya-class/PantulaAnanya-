@@ -24,12 +24,12 @@ const CONTENT = {
 
   photos: [
     { label: "At work",  src: "photo-work.jpg",   alt: "Ananya in a black blazer" },
-    { label: "Off duty", src: "photo-casual.jpg", alt: "Ananya taking a selfie at a cafe" }
+    { label: "Off duty", src: "photocasual2.jpg", alt: "Ananya taking a selfie at a cafe" }
   ],
 
   email: "ananyaanu151@gmail.com",
   phone: "+91 8499811978",            // set to "" to hide your number
-  linkedin: "https://linkedin.com/in/ananya-pantula",
+  linkedin: "https://www.linkedin.com/in/pantula-ananya-910112221/",
   github: "https://github.com/Ananya-class",
   resume: "https://drive.google.com/file/d/1MH6iHaqg6OsqCy3uxF9UT9BQB6i48jRg/view?usp=sharing",                         // set to "" to hide the button
 
