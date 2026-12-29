@@ -1,6 +1,6 @@
 
 
-####**PANTULA ANANYA**
+# **PANTULA ANANYA**
 ### **FULL-STACK DEVELOPER • AI/ML & GENAI • SAC PRESIDENT • YI YUVA CHAIR**
 
 [![LIVE PORTFOLIO](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-OPEN_SITE-000000?style=for-the-badge)](https://ananya-class.github.io/PantulaAnanya-/)
