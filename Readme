@@ -1,0 +1,27 @@
+# Pantula Ananya — Portfolio
+
+🌐 **Live Site:** https://ananya-class.github.io/PantulaAnanya-/  
+💼 **LinkedIn:** https://www.linkedin.com/in/ananya-pantula-910112221/  
+🐙 **GitHub:** https://github.com/Ananya-class  
+
+## About
+Personal portfolio website showcasing my projects, internships, leadership roles, and achievements. Built with **HTML, CSS, and Vanilla JavaScript**.
+
+## Featured Projects
+- **InfoBridge AI** — Multi-source RAG platform built with Python, FastAPI, LangGraph, and Qdrant.
+- **SALT2SOURCE** — Web app built with React and Supabase for clean water generation methods.
+- **SkillSwap** — Peer-to-peer student skill-exchange platform.
+- **Lung Cancer Detection** — Deep learning research combining CNNs with Trigonometric FLANN on the LIDC-IDRI dataset.
+- **BioVault** — National-level project presented at Future 6.0 & CII Yi Kochi Inspiration Summit.
+
+## Files
+- `index.html` — Page layout & sections
+- `styles.css` — Styling & responsiveness
+- `content.js` — Editable portfolio data
+- `script.js` & `demos.js` — Interactive UI & previews
+
+## Update Locally
+```bash
+git clone [https://github.com/Ananya-class/PantulaAnanya-.git](https://github.com/Ananya-class/PantulaAnanya-.git)
+cd PantulaAnanya-
+git add . && git commit -m "Update portfolio" && git push origin main
