@@ -24,7 +24,7 @@ const CONTENT = {
 
   photos: [
     { label: "At work",  src: "photo-work.jpg",   alt: "Ananya in a black blazer" },
-    { label: "Off duty", src: "photocasual2.jpg", alt: "Ananya taking a selfie at a cafe" }
+    { label: "Off duty", src: "photo-casual.jpg", alt: "Ananya taking a selfie at a cafe" }
   ],
 
   email: "ananyaanu151@gmail.com",
