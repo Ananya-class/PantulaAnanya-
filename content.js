@@ -73,28 +73,21 @@ const CONTENT = {
       title: "Office Life Doodle Sheet",
       tool: "Adobe Express / Illustration",
       tag: "Editorial & Stickers",
-      src: "image1.jpg.jpeg",
+      src: "image1.jpg",
       alt: "Warm peach doodle sheet showing office expressions, ideas, gifts, and celebrations"
     },
     {
       title: "HOT DEALS Sale Collage",
       tool: "Adobe Express",
       tag: "Campaign & Fashion",
-      src: "image2.jpg.jpeg",
+      src: "image2.jpg",
       alt: "Fashion sale poster collage with red badge, editorial portraits, and dress sketches"
-    },
-    {
-      title: "WINE Editorial Graphic",
-      tool: "Adobe Express",
-      tag: "Typography & Poster",
-      src: "image3.jpg.jpeg",
-      alt: "Monochrome poster combining serif WINE typography, wine glass, and high heels"
     },
     {
       title: "Polaroid & Doodle Scrapbook",
       tool: "Adobe Express",
       tag: "Social Collage",
-      src: "image4.jpg.jpeg",
+      src: "image4.jpg",
       alt: "Soft blue scrapbook collage with tilted Polaroid frames and hand-drawn hearts and birds"
     }
   ],
