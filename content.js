@@ -67,6 +67,7 @@ const CONTENT = {
       code: "https://github.com/Ananya-class/Lung-cancer-Prediction", live: "",
       demo: "lung", colors: ["#fff0f2", "#a81c45"] }
   ],
+  
   designs: [
     {
       title: "Office Life Doodle Sheet",
